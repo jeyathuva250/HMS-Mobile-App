@@ -36,6 +36,7 @@
   },
   "devDependencies": {
     "@types/react": "~19.1.10",
+    "dotenv": "^17.4.2",
     "typescript": "~5.9.2"
   }
 }

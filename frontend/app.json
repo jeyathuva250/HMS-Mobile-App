@@ -9,6 +9,9 @@
       "expo-secure-store",
       "@react-native-community/datetimepicker"
     ],
+    "android": {
+      "package": "com.janindudesilva.hmsmobile"
+    },
     "experiments": {
       "typedRoutes": true
     }
